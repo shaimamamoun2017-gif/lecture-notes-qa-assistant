@@ -38,15 +38,11 @@ The partially correct answer concerned why positional encoding is used. The assi
 
 This project runs as a Kaggle notebook.
 
-1. Create a Kaggle notebook and upload `lecture_notes_qa_assistant.ipynb`.
+1. Create a Kaggle notebook and upload `lecture-notes-qa-assistant.ipynb`.
 2. Turn **Internet** on.
 3. Upload your own PDF as a private dataset, and update the `PDF_PATH` variable in the notebook.
 4. Create a Gemini API key in Google AI Studio and store it in Kaggle **Secrets** under the name `GEMINI_API_KEY`.
-5. Run all cells. The notebook installs its own packages:
-
-```
-pip install pypdf sentence-transformers numpy google-genai
-```
+5. Run all cells. The notebook installs its own packages, and the full list is in `requirements.txt`.
 
 ## Future work
 
